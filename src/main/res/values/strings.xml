@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">切换输入法</string>
+    <string name="tile_label">输入法</string>
+    <string name="card_title">切换输入法</string>
+    <string name="card_subtitle">当前：%1$s</string>
+    <string name="card_description">切换输入法，当前 %1$s</string>
+    <string name="ime_fallback">系统输入法</string>
+    <string name="picker_error">无法打开输入法选择器</string>
+</resources>

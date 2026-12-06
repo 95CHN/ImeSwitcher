@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+.kotlin/
+build/
+
+# Local machine configuration
+local.properties
+
+# Signing material — never commit
+sign/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
