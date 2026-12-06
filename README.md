@@ -19,7 +19,8 @@ HyperOS 3 / Miuix 风格的极简输入法切换工具：点按控制中心「�
 需要 JDK 17 与 Android SDK（compileSdk 37.2）。
 
 ```bash
-gradle assembleRelease
+./gradlew assembleRelease      # macOS / Linux
+gradlew.bat assembleRelease    # Windows
 ```
 
 签名文件 `sign/imeswitch.p12` 与密码配置 `local.properties` 均为本地文件，不包含在仓库中。
